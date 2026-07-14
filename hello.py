@@ -30,9 +30,10 @@
 #                   MAIN FUNCTION
 #------------------------------------------------
 def main():
-
+    number = input("Input a number 1-10: ")
     #To print something to the screen in Python.
     print("\n Hello Python Multiverse!\n\n")
+    print(number+"\n")
 
 
 #Call the main function
